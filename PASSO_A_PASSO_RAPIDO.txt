@@ -1,0 +1,20 @@
+PUBLICAÇÃO DO SITE NO GITHUB PAGES — 6 PASSOS
+
+1. Entre em https://github.com/new (faça login).
+2. Em Repository name, coloque: gerenciador-multinuvem-site. Marque Public e Create repository.
+3. Abra Add file > Upload files. Envie OS SEIS ARQUIVOS DO SITE da raiz deste ZIP: index.html, privacidade.html, termos.html, contato.html, estilo.css, favicon.svg; opcional .nojekyll. NÃO envie credenciais OAuth!
+4. Clique em Commit changes.
+5. Vá em Settings > Pages > Build and deployment > Source: Deploy from a branch > Branch: main > /(root) > Save.
+6. Abra a URL mostrada em Settings > Pages. O padrão é https://SEU_USUARIO.github.io/gerenciador-multinuvem-site/
+
+GOOGLE CLOUD > Google Auth Platform > Branding
+Página inicial: https://SEU_USUARIO.github.io/gerenciador-multinuvem-site/
+Política: https://SEU_USUARIO.github.io/gerenciador-multinuvem-site/privacidade.html
+Termos: https://SEU_USUARIO.github.io/gerenciador-multinuvem-site/termos.html
+
+IMPORTANTE:
+- O site já traz texto inicial completo sobre finalidade, permissões, privacidade e termos, e um canal de contato via Issues do repositório. Verifique as declarações conforme a versão realmente distribuída.
+- O link de contato é calculado automaticamente na página GitHub Pages; habilite a aba Issues em Settings > General > Features caso esteja desligada.
+- A publicação no GitHub não significa verificação de domínio. Para comprovação de propriedade e verificação OAuth, o Google pode exigir domínio personalizado verificável e outras etapas. Acesso amplo ao Google Drive pode exigir verificação de escopos.
+- NUNCA envie client_secret.json, rclone.conf, tokens ou senhas ao repositório.
+- Este é um site informativo estático, não um servidor para webhooks, pagamentos ou cadastro de usuários.

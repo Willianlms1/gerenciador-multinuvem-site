@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Como entrar em contato sobre o projeto Gerenciador Multinuvem.">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+<title>Contato — Gerenciador Multinuvem</title>
+</head>
+<body>
+<header><div class="shell"><a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">☁</span><span>Gerenciador Multinuvem</span></a><nav aria-label="Navegação principal"><a href="index.html">Início</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos de uso</a><a href="contato.html">Contato</a></nav></div></header>
+
+<main class="shell"><article class="content">
+<h1>Contato</h1>
+<p>O Gerenciador Multinuvem está em desenvolvimento. Para sugestões, problemas técnicos ou dúvidas gerais, utilize a área de solicitações (<em>Issues</em>) do repositório público onde este site está hospedado.</p>
+<div class="notice"><strong>Atenção:</strong> as solicitações no GitHub podem ser públicas. Nunca envie senhas, tokens OAuth, arquivos pessoais, códigos de cartão, documentos ou outras informações confidenciais por esse canal.</div>
+<p><a class="btn" id="github-contact" href="https://github.com/">Abrir canal do projeto no GitHub</a></p>
+<p id="github-info" class="subtle">O endereço é preenchido automaticamente depois que o site é publicado no GitHub Pages.</p>
+<h2>Revogação de acesso ao Google</h2><p>Para cancelar a autorização de uma conta Google conectada, visite <a href="https://myaccount.google.com/connections">Conexões de terceiros da Conta Google</a>.</p>
+<h2>Solicitações que contenham informações pessoais</h2><p>Não envie dados pessoais em solicitações públicas. Entre inicialmente em contato apenas com informações genéricas para combinar um canal privado de atendimento, quando necessário.</p>
+</article></main>
+<script>
+(function(){
+  var host=location.hostname.toLowerCase();
+  var p=location.pathname.split('/').filter(Boolean);
+  if(host.endsWith('.github.io')){
+   var user=host.slice(0,-'.github.io'.length);
+   var repo=(p.length&&p[0].toLowerCase().endsWith('.html'))?user+'.github.io':(p[0]||user+'.github.io');
+   if(/^[a-z0-9-]+$/i.test(user)&&/^[a-z0-9._-]+$/i.test(repo)){
+    var url='https://github.com/'+encodeURIComponent(user)+'/'+encodeURIComponent(repo)+'/issues';
+    var link=document.getElementById('github-contact');
+    link.href=url;
+    document.getElementById('github-info').textContent='Canal do projeto: '+url+' (as Issues devem estar habilitadas no repositório).';
+   }
+  }
+})();
+</script>
+
+<footer><div class="shell"><span>© 2026 · Gerenciador Multinuvem · Projeto independente, em desenvolvimento.</span><span><a href="privacidade.html">Privacidade</a> · <a href="termos.html">Termos</a> · <a href="contato.html">Contato</a></span></div></footer>
+</body></html>

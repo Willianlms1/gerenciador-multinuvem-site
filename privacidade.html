@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Como o Gerenciador Multinuvem utiliza e protege dados das contas e do Google Drive.">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+<title>Política de Privacidade — Gerenciador Multinuvem</title>
+</head>
+<body>
+<header><div class="shell"><a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">☁</span><span>Gerenciador Multinuvem</span></a><nav aria-label="Navegação principal"><a href="index.html">Início</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos de uso</a><a href="contato.html">Contato</a></nav></div></header>
+
+<main class="shell"><article class="content">
+<h1>Política de Privacidade</h1>
+<p class="subtle"><strong>Aplicativo:</strong> Gerenciador Multinuvem · <strong>Atualizada em:</strong> <time datetime="2026-12-19">19/12/2026</time></p>
+<p>Este documento descreve os tratamentos de dados previstos e conhecidos para o Gerenciador Multinuvem, aplicativo desktop em desenvolvimento. Recursos de catálogo, conexão com nuvens, anúncios, IA e Premium podem variar conforme a versão efetivamente utilizada.</p>
+<h2>1. Quem controla os dados?</h2>
+<p>O Gerenciador Multinuvem é um projeto de software independente. Para dúvidas e solicitações sobre privacidade, utilize o <a href="contato.html">canal de contato público do projeto</a>, sem divulgar em público senhas, tokens, documentos pessoais ou dados bancários. O canal pode mudar quando o projeto tiver estrutura de suporte definitiva.</p>
+<h2>2. Que informações podem ser tratadas?</h2>
+<ul>
+<li><strong>Conexões autorizadas:</strong> identificador da conta, nome do serviço, definições de conexão e tokens OAuth ou outras credenciais de acesso. O Rclone e o aplicativo podem armazenar essas informações no computador do usuário.</li>
+<li><strong>Informações dos arquivos:</strong> nomes, caminhos, IDs dos provedores, tamanhos, datas, descrições, extensões, links de compartilhamento e imagens representativas, para navegação e catalogação.</li>
+<li><strong>Uso de funções opcionais:</strong> se serviços de conta/Premium forem ativados, nome, e-mail, ID de cliente, períodos de assinatura e registros de pagamento podem ser processados na infraestrutura do projeto.</li>
+<li><strong>Serviços opcionais de IA e publicidade:</strong> dados enviados a terceiros dependem de recursos ativados e da escolha do usuário; são detalhados antes da implementação pública.</li>
+</ul>
+<h2>3. Para que o Google Drive é acessado?</h2>
+<p>O acesso à API do Google Drive tem o objetivo de permitir que o próprio usuário localize, visualize metadados, faça upload, download, cópia, movimentação, organização, renomeação e exclusão de arquivos ou pastas, dentro das permissões concedidas. Algumas operações exigem acesso amplo ao Drive. Não solicitamos esse acesso para vender informações ou criar perfis publicitários com base no conteúdo dos arquivos.</p>
+<h2>4. Onde ficam os dados e com quem podem ser compartilhados?</h2>
+<p>Na arquitetura atual, catálogo e configurações são mantidos principalmente na pasta de dados local do aplicativo. Informações necessárias às operações são transmitidas aos provedores escolhidos pelo usuário. Uma transferência entre nuvens pode passar pelo computador do usuário ou por um intermediário técnico quando um recurso específico o exigir, devendo essa condição ser indicada antes da operação.</p>
+<p>Se o usuário ativar IA, recursos Premium, anúncios ou serviços remotos, poderão ocorrer trocas de dados com fornecedores distintos, conforme a função habilitada. O site informativo hospedado no GitHub Pages não recebe credenciais OAuth nem processa pagamentos. A plataforma GitHub pode processar dados técnicos próprios de visitas, conforme as políticas dela.</p>
+<h2>5. Uso de dados obtidos das APIs do Google</h2>
+<p>Os dados obtidos pelas APIs do Google são usados para fornecer e aprimorar funcionalidades solicitadas pelo próprio usuário. Não serão vendidos, nem empregados para publicidade personalizada a partir do conteúdo do Drive. Se aplicável, o uso e a transferência de informações obtidas pelas APIs do Google seguirão a <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado (<em>Limited Use</em>).</p>
+<h2>6. Segurança, retenção e exclusão</h2>
+<p>O usuário deve proteger sua pasta local, pois ela pode conter tokens e outras credenciais. Dados locais do catálogo e configurações permanecem até serem modificados ou excluídos pelo usuário, ou removidos com a pasta de dados. Informações eventualmente registradas em servidores remotos podem seguir prazos legais e operacionais próprios, que deverão ser divulgados antes da ativação em produção.</p>
+<p>Para revogar o acesso ao Google Drive, visite as <a href="https://myaccount.google.com/connections" rel="noopener noreferrer">Conexões de terceiros da Conta Google</a> e remova a autorização. A revogação impede novas operações, mas não elimina cópias de arquivos que você tenha transferido voluntariamente entre serviços. Você também pode remover a configuração local da conta no aplicativo.</p>
+<h2>7. Pagamentos e anúncios</h2>
+<p>O projeto prevê planos Premium processados pelo Mercado Pago, com confirmação da transação pelo servidor. Não é necessário nem previsto armazenar localmente o número completo do cartão ou o CVV. Anúncios, quando ativados, serão fornecidos por prestadores ou campanhas configuradas no aplicativo; o conteúdo deverá ser moderado e as práticas de privacidade dos prestadores informadas.</p>
+<h2>8. Inteligência artificial</h2>
+<p>A geração opcional de descrições ou sugestões de imagens com IA poderá encaminhar nomes, metadados ou outros dados selecionados para uma API de IA. O aplicativo deve informar ao usuário a finalidade e permitir que ele escolha os arquivos antes de uma operação em lote. O conteúdo privado dos arquivos não deverá ser enviado automaticamente à IA sem informação e autorização adequadas.</p>
+<h2>9. Direitos e contato</h2>
+<p>O usuário poderá solicitar informações e correções referentes aos dados mantidos pelo projeto, quando a infraestrutura de contas estiver ativa. Para contato, consulte a <a href="contato.html">página de contato</a>. Não publique dados sensíveis em solicitações públicas.</p>
+<h2>10. Alterações da política</h2>
+<p>Esta política poderá ser atualizada conforme novos recursos forem implementados. Alterações relevantes devem ser comunicadas e permanecer disponíveis nesta página.</p>
+<div class="notice"><strong>Nota:</strong> esta política refere-se à versão beta e à arquitetura definida para o projeto. Antes de disponibilizar o aplicativo ao público ou submeter escopos sensíveis/restritos à verificação do Google, o responsável deverá conferir que a prática real corresponde integralmente a estas declarações.</div>
+</article></main>
+
+<footer><div class="shell"><span>© 2026 · Gerenciador Multinuvem · Projeto independente, em desenvolvimento.</span><span><a href="privacidade.html">Privacidade</a> · <a href="termos.html">Termos</a> · <a href="contato.html">Contato</a></span></div></footer>
+</body></html>
